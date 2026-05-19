@@ -9,7 +9,16 @@ We implemented a nonlinear poro-viscoelastic formulation with the aim of charact
 The tissue is modelled as a biphasic material consisting in an immiscible aggregate of a nonlinear viscoelastic solid skeleton saturated with pore fluid. The governing equations are linearised using automatic differentiation and solved monolithically for the unknown solid displacements and fluid pore pressure values. 
 
 A detailed description of the formulation, it's verification, and the results obtained can be found in:
-* E. Comellas, S. Budday, J.-P. Pelteret, G. A. Holzapfel and P. Steinamnn (2020), Modeling the porous and viscous responses of human brain tissue behavior, Computer Methods in Applied Mechanics and Engineering (accepted for publication, article reference: CMA_CMAME-D-19-01616).
+* E. Comellas, S. Budday, J.-P. Pelteret, G. A. Holzapfel and P. Steinmann (2020), Modeling the porous and viscous responses of human brain tissue behavior, Computer Methods in Applied Mechanics and Engineering, 369, 113128. DOI: https://doi.org/10.1016/j.cma.2020.113128.
+
+Original source
+---------------
+
+This repository is derived from the supplementary code and input files associated with the paper above:
+
+* Ester Comellas, Silvia Budday, Jean-Paul Pelteret, Gerhard A. Holzapfel, Paul Steinmann (2020), "Modeling the porous and viscous responses of human brain tissue behavior", Computer Methods in Applied Mechanics and Engineering, 369, 113128. DOI: https://doi.org/10.1016/j.cma.2020.113128.
+
+Local modifications in this repository add configurable iterative solver options for comparing the original direct solver with GMRES/FGMRES, ILU, AMG, and block Schur-preconditioned variants.
 
 In this paper we show that nonlinear poroelasticity alone can reproduce consolidation experiments, yet it is insufficient to capture stress conditioning due to cyclic loading. We also discuss how the poroelastic response exhibits preconditioning and hysteresis in the fluid flow space, with porous and viscous effects being highly interrelated.
 
@@ -87,5 +96,4 @@ Recommended literature
 * G. Franceschini, D. Bigoni, P. Regitnig and G. A. Holzapfel (2006), Brain tissue deforms similarly to  filled elastomers and follows consolidation theory, Journal of the Mechanics and Physics of Solids 54(12):2592-2620. DOI: [10.1016/j.jmps.2006.05.004](https://doi.org/10.1016/j.jmps.2006.05.004);
 * S. Budday, G. Sommer, J. Haybaeck, P. Steinmann, G. A. Holzapfel and E. Kuhl (2017), Rheological characterization of human brain tissue, Acta Biomaterialia 60:315-329. DOI: [10.1016/j.actbio.2017.06.024](https://doi.org/10.1016/j.actbio.2017.06.024);
 * G.A. Holzapfel (2001), Nonlinear Solid Mechanics. A Continuum Approach for Engineering, John Wiley & Sons. ISBN: [978-0-471-82319-3](http://eu.wiley.com/WileyCDA/WileyTitle/productCd-0471823198.html);
-
 
