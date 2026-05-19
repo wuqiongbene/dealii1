@@ -1,0 +1,21 @@
+﻿# Build directories
+build/
+build-gcc9/
+build-metis/
+
+# Runtime outputs
+*.sol
+*.vtu
+*.pvtu
+*.pvd
+RESULTS/
+bench_*.log
+
+# Local/OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
